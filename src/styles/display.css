@@ -1,0 +1,15 @@
+.display {
+  margin-top: 20px;
+  background: #181f32;
+  color: white;
+  height: 120px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  padding-right: 30px;
+  font-size: 55px;
+  font-weight: bold;
+}

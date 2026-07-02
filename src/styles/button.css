@@ -1,0 +1,36 @@
+.btn {
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  background: #e9e2d9;
+  color: #444b5b;
+
+  box-shadow: 0 5px #b5a89a;
+}
+
+.delete {
+  background: #647299;
+  color: white;
+  box-shadow: 0 5px #404e72;
+}
+
+.reset {
+  grid-column: span 2;
+
+  background: #647299;
+  color: white;
+  box-shadow: 0 5px #404e72;
+}
+
+.equal {
+  grid-column: span 2;
+
+  background: #d13f30;
+  color: white;
+  box-shadow: 0 5px #8b2417;
+}

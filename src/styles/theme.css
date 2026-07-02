@@ -1,0 +1,28 @@
+.theme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.numbers {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+}
+
+.toggle {
+  margin-top: 5px;
+  width: 60px;
+  height: 24px;
+  background: #181f32;
+  border-radius: 20px;
+  padding: 3px;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #d13f30;
+}

@@ -1,0 +1,13 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.reset {
+  grid-column: span 2;
+}
+
+.equal {
+  grid-column: span 2;
+}
